@@ -1,0 +1,7 @@
+flask
+firebase-admin
+scikit-learn
+numpy
+gdown
+joblib
+gunicorn
