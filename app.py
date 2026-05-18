@@ -33,3 +33,6 @@ BUDGET_NORM = config['BUDGET_NORM']
 if not firebase_admin._apps:
     firebase_admin.initialize_app(credentials.Certificate(KEY_PATH))
 db = firestore.client()
+if __name__ == '__main__':
+    port = int(os.environ.get('PORT', 5000))
+    app.run(host='0.0.0.0', port=port)
